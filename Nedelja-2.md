@@ -1,0 +1,3 @@
+-Nacrtano drvece
+-Dodata funkcionalnost za rast drveca
+-Dodata funkcionalnost za dodavanje buba u drvece 
