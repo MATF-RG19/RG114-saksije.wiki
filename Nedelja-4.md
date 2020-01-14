@@ -1,5 +1,6 @@
 Uradjeno:  
 * -Dodat GKI  
-* -Dodat brojac poena  
+* -Dodat brojac poena
+  
 Za sledecu nedelju:  
 * -Dodati teksture  
